@@ -41,6 +41,18 @@ Total |   | 0 | 25 | -23 | 23
 
 ## 5.3 Product Architecture
 
+**1. Powder storage and feeding unit**
+
+**Working**: Powder materials are stored in separate hoppers. When a batch is required, the feeder mechanism releases powder from the storage container.
+
+**2. Weighing and batching unit**
+
+**Working**: The powder coming from the feeding unit is collected in a weighing hopper. The load cell measures the weight of the powder continuously.
+
+**3. Mixing and Control Unit**
+
+**Working**: The measured powders enter the mixer where the motor rotates the drum to blend the materials evenly. The control unit manages the sequence of operations
+
 ## 5.4 Function Clustering
 <img width="1536" height="1024" alt="469b3223-6030-4bbc-b07a-de918f60b8ab" src="https://github.com/user-attachments/assets/315087db-4b1b-48c4-9592-d832dfb03c76" />
 
