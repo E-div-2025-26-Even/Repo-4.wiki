@@ -39,7 +39,7 @@ Cost | 6 | Datum | + | + | +
 
 ## 5.2 Selected Design
 
-## 5.3 Product Architecture
+## 5.3 Product Architecture(Subsystems)
 
 **1. Powder storage and feeding unit**
 
