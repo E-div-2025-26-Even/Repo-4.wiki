@@ -60,7 +60,7 @@ Good machinability
 
 Long service life 
 
-### Summary of Sustainability 
+# Summary of Sustainability 
 
 The material selection for the project was made with consideration for sustainability, functionality, and ease of fabrication. Foam sheets were used because they are lightweight, reducing the overall material consumption and transportation energy while providing adequate structural support. Acrylic sheets were selected for their durability, reusability, and corrosion resistance, which contribute to a longer service life and reduce the need for frequent replacement. Their transparency also eliminates the need for additional monitoring components by allowing direct visual inspection of the process.
 
