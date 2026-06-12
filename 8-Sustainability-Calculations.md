@@ -45,7 +45,10 @@ Corrosion and moisture resistant
 
 Smooth surface finish
 
-## Nylon Rod  was selected for the following key properties:
+## Nylon Rod 
+ 
+It  was selected for the following key properties:
+
 High strength and toughness
 
 Excellent wear resistance 
