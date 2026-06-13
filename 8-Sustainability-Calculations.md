@@ -5,8 +5,8 @@
 
 SN| Component          |Qty| Length (m) | Width(m)| Thickness (m) | Volume (m³)  | Unit Embodied Energy (MJ/m³) | Total Embodied Energy (MJ)
 --| -------------------|---| ---------- | --------| ------------- | ------------ | -----------------------------| --------------------------
-1 | Foam Sheet (10 mm) | 3 | L₁         | W₁      | 0.010         |L₁× W₁× 0.010 | 90                           | 90
-2 | Acrylic Sheet(3 mm)| 1 | L₂         | W₂      | 0.003         |L₂× W₂×0.003  | 117                          | 117
+1 | Foam Sheet (10 mm) | 3 | 30         | 14      | 0.010         |30× 14× 0.010 | 90                           | 378
+2 | Acrylic Sheet(3 mm)| 1 | 10         | 10      | 0.003         |L₂× W₂×0.003  | 117                          | 117
 3 | Acrylic Sheet(5 mm)| 1 | L₃         | W₃      | 0.005         |L₃× W₃× 0.005 | 117                          | 117
 4 | Acrylic Sheet      | 1 | L₄         | W₄      | t             |L₄ × W₄ × t   | 117                          | 117
 5 | Nylon Rod (20 mm)  | 2 | L₅         | 0.020   | —             | π(0.020²/4)L5| 200                          | 200
